@@ -1,0 +1,12 @@
+{
+  "rows": 6,
+  "columns": 10,
+  "vehicles": [
+    { "id": "A", "cell": "a3", "length": 2, "orientation": "horizontal" },
+    { "id": "B", "cell": "i4", "length": 2, "orientation": "horizontal" },
+    { "id": "C", "cell": "d2", "length": 3, "orientation": "vertical" },
+    { "id": "D", "cell": "g3", "length": 2, "orientation": "vertical" },
+    { "id": "E", "cell": "b5", "length": 3, "orientation": "horizontal" },
+    { "id": "F", "cell": "f1", "length": 2, "orientation": "horizontal" }
+  ]
+}

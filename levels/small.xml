@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- A small 4 x 8 level: A must reach the right edge, B the left edge. -->
+<board rows="4" columns="8">
+    <vehicle id="A" cell="a2" length="2" orientation="horizontal"/>
+    <vehicle id="B" cell="g3" length="2" orientation="horizontal"/>
+    <vehicle id="C" cell="d1" length="2" orientation="vertical"/>
+    <vehicle id="D" cell="e3" length="2" orientation="vertical"/>
+    <vehicle id="E" cell="f1" length="3" orientation="horizontal"/>
+</board>

@@ -1,0 +1,6 @@
+..C...DDD...
+..C.E...F.G.
+AAC.E...F.G.
+.H...I..F.BB
+.HJJ.I.KK...
+.....I....LL
