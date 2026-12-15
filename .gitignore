@@ -1,0 +1,20 @@
+# Maven build output
+target/
+
+# Runtime files created by the program
+data/
+logs/
+*.mv.db
+*.trace.db
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
